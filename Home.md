@@ -11,22 +11,21 @@ Implementação de Cores Realizados por Estímulos Sensíveis; O jogo se passa e
 
 ### 2.1 Funcionalidades Principais
 
-* Motor do Jogo:
-* Fases predefinidas para uma melhor progressão.
-* Movimentação em três dimensões (esquerda, cima, direita, frente, baixo, atrás).
-* Detecção de colisões e gravidade.
-* Aumento de dificuldade por nível e escolhas do jogador no desenvolvimento da história.
+- **Motor do Jogo:**
+  - Fases predefinidas para uma melhor progressão.
+  - Movimentação em três dimensões (esquerda, cima, direita, frente, baixo, atrás).
+  - Detecção de colisões e gravidade.
+  - Aumento de dificuldade por nível e escolhas do jogador no desenvolvimento da história.
 
-* Interface Gráfica:
-* Renderização 3D por Unity.
-* Display mostrando o nível atual.
-* Telas de menu/pausa/créditos/configurações/tela final.
+- **Interface Gráfica:**
+  - Renderização 3D por Unity.
+  - Display mostrando o nível atual.
+  - Telas de menu, pausa, créditos, configurações e tela final.
 
-* Extras:
-* Efeitos sonoros (dublagem dos personagens, SFX para interações, músicas).
-* Tempo em fases (para speedrunners).
-* Comandos de voz.
-
+- **Extras:**
+  - Efeitos sonoros (dublagem dos personagens, SFX para interações, músicas).
+  - Tempo em fases (para speedrunners).
+  - Comandos de voz.
 
 ### 2.2 Arquitetura do Código
 
