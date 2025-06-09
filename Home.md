@@ -74,4 +74,39 @@ Implementação de Cores Realizados por Estímulos Sensíveis; O jogo se passa e
 ```
 
 ## 3. Metas de entrega
-### Etapa 1. Protótipo básico
+
+### Etapa 1. Protótipo básico (1-2 meses)
+- Configuração do jogo na engine.
+- Familiarização com o ambiente Unity e linguagem C#.
+- Criação dos scripts básicos (Controle do jogador, etc).
+- Modelos básicos no Blender.
+- Testes do jogo.
+- Desenvolvimento de dublagens básicas.
+
+### Etapa 2. Lógica e aprimoração (2 meses)
+- Scripts fundamentais do jogo.
+- Funcionamento dos botões, caixas e elementos fundamentais dos níveis.
+- Telas estáticas (menu, créditos, etc).
+
+## Etapa 3. Modelagem (2 meses)
+- Criação dos modelos de personagens.
+- Desenvolvimento das interfaces de usuário.
+- Modelos de itens do jogo.
+
+## Etapa 4. Sonografia (1 mês)
+- Dublagem completa da história do jogo.
+- Soundtracks / Músicas.
+- Efeitos sonoros.
+- Comandos de voz ao jogo.
+
+## Etapa 5. Animações (1 mês)
+- Animações de telas UI.
+- Animações dos personagens (V1, V2).
+- Animações do protagonista do jogo.
+- Tela de créditos animada.
+- Easter egg.
+
+## Etapa 6. Testes e finalização (1 mês)
+- Testes e ajustes finais no jogo.
+- Caça e correção de bugs.
+- Documentações.
