@@ -29,7 +29,7 @@ Implementação de Cores Realizados por Estímulos Sensíveis; O jogo se passa e
 
 ### 2.2 Arquitetura do Código
 
-`Assets/
+```Assets/
 ├── Scripts/                         # Scripts principais do jogo
 │   ├── Core/                        # Núcleo do jogo
 │   │   ├── GameManager.cs           # Controle geral do jogo (estados, fases, pausa, etc.)
@@ -71,7 +71,7 @@ Implementação de Cores Realizados por Estímulos Sensíveis; O jogo se passa e
 ├── Audio/                           # Arquivos de música, voz e efeitos
 ├── Fonts/                           # Tipografias usadas na UI
 └── Resources/                       # Assets carregados dinamicamente (opcional)
-`
+```
 
 ## 3. Metas de entrega
 ### Etapa 1. Protótipo básico
