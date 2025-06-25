@@ -1,12 +1,14 @@
 # Documentação do projeto: ICRES
 
 ## 1. Visão geral
-**Tecnologia utilizada:** C# + Unity Engine.
-**Descrição:** Jogo de puzzle de cores em 3D usando Unity para renderização e lógica do jogo.
+**Tecnologia utilizada:** C# + Unity Engine. <br>
+***
+
+**Descrição:** Jogo de puzzle de cores em 3D usando Unity para renderização e lógica do jogo. <br>
 **Objetivo:** Criar um jogo de quebra cabeças em que o jogador precisa utilizar das mecânicas de cores para passar das fases. As mecânicas envolvem trocar de cor, botões e etc.
 
 ## 2. Descrição detalhada
-### O que é ICRES?
+### O que é ICRES? 
 Implementação de Cores Realizados por Estímulos Sensíveis; O jogo se passa em um experimento de uma empresa que testa em suas "cobaias" o poder de trocar de cores. Através desses experimentos, acontecem as fases do jogo.
 
 ### 2.1 Funcionalidades Principais
